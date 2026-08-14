@@ -74,6 +74,8 @@ floripa-petshop/
 Não é necessário instalar nenhum programa ou dependência, pois o projeto foi feito
 apenas com HTML, CSS e JavaScript puros (sem frameworks ou back-end).
 
+Para visualização rápida no navegador: [Acesse o Floripa PetShop](https://willianosaida.github.io/floripa-petshop/) 
+
 1. Extraia o arquivo `.zip` recebido em uma pasta no seu computador.
 2. Entre na pasta `floripa-petshop`.
 3. Dê um duplo clique no arquivo **`index.html`** — ele abrirá automaticamente no
