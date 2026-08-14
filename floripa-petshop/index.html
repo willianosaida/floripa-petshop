@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floripa PetShop | Cuidado e carinho para o seu pet</title>
+  <meta name="description" content="Floripa PetShop: banho e tosa, consultas veterinárias, hotel para pets e loja de produtos em Florianópolis.">
+
+  <!-- Fontes do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO / NAVEGAÇÃO ===================== -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#topo" class="logo">
+        <img src="images/paw.svg" alt="" class="logo__icon">
+        <span>Floripa <strong>PetShop</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#sobre" class="nav__link">Sobre</a></li>
+          <li><a href="#servicos" class="nav__link">Serviços</a></li>
+          <li><a href="#contato" class="nav__link">Contato</a></li>
+        </ul>
+        <a href="#contato" class="btn btn--primary nav__cta">Agendar horário</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== SEÇÃO DE DESTAQUE (HERO) ===================== -->
+    <section class="hero" id="topo">
+      <div class="container hero__container">
+
+        <div class="hero__content">
+          <span class="hero__eyebrow">Florianópolis · SC</span>
+          <h1 class="hero__title">Seu pet merece <span>cuidado de verdade</span></h1>
+          <p class="hero__text">
+            Banho, tosa, consultas veterinárias e hospedagem em um só lugar.
+            Cuidamos do seu companheiro com o mesmo carinho que ele te dá todos os dias.
+          </p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary">Agendar horário</a>
+            <a href="#servicos" class="btn btn--outline">Ver serviços</a>
+          </div>
+        </div>
+
+        <!-- imagem sobreposta usando position relative/absolute -->
+        <div class="hero__figure">
+          <div class="hero__blob"></div>
+          <img src="images/hero-pet.svg" alt="Ilustração de um cachorro e um gato juntos" class="hero__image">
+          <div class="hero__badge">
+            <strong>+10</strong>
+            <span>anos cuidando de pets</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO SOBRE ===================== -->
+    <section class="sobre" id="sobre">
+      <div class="container sobre__container">
+
+        <div class="sobre__texto">
+          <span class="section__eyebrow">Nossa história</span>
+          <h2 class="section__title">Feito por quem ama animais</h2>
+          <p>
+            O Floripa PetShop nasceu em Florianópolis com um propósito simples: tratar cada pet
+            que passa pela nossa porta como se fosse da família. Nossa equipe é formada por
+            veterinários, tosadores e atendentes apaixonados por bichos, prontos para oferecer
+            o melhor atendimento para o seu companheiro.
+          </p>
+          <p>
+            Hoje somos referência no bairro, com uma estrutura pensada para o conforto e a
+            segurança de cães e gatos de todos os portes.
+          </p>
+        </div>
+
+        <!-- indicadores organizados com flexbox -->
+        <div class="sobre__indicadores">
+          <div class="indicador">
+            <strong class="indicador__numero">3200+</strong>
+            <span class="indicador__label">pets atendidos</span>
+          </div>
+          <div class="indicador">
+            <strong class="indicador__numero">10</strong>
+            <span class="indicador__label">anos de experiência</span>
+          </div>
+          <div class="indicador">
+            <strong class="indicador__numero">98%</strong>
+            <span class="indicador__label">clientes satisfeitos</span>
+          </div>
+          <div class="indicador">
+            <strong class="indicador__numero">4</strong>
+            <span class="indicador__label">especialistas na equipe</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO DE SERVIÇOS ===================== -->
+    <section class="servicos" id="servicos">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__eyebrow">O que fazemos</span>
+          <h2 class="section__title">Nossos serviços</h2>
+          <p class="section__subtitle">Tudo o que o seu pet precisa, em um só endereço.</p>
+        </div>
+
+        <div class="servicos__grid">
+
+          <article class="card">
+            <div class="card__icone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M7 12a5 5 0 0 1 10 0v3a5 5 0 0 1-10 0v-3Z"/>
+                <path d="M9 3c0 1.5-1 2-1 3.5S9 9 9 9"/>
+                <path d="M15 3c0 1.5 1 2 1 3.5S15 9 15 9"/>
+              </svg>
+            </div>
+            <h3 class="card__titulo">Banho e Tosa</h3>
+            <p class="card__texto">Higiene completa com produtos hipoalergênicos e tosa personalizada para cada raça.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21s-7-4.35-9.5-8.5C1 9 2.5 5.5 6 5c2-.3 3.5 1 4 2 .5-1 2-2.3 4-2 3.5.5 5 4 3.5 7.5C19 16.65 12 21 12 21Z"/>
+                <path d="M9 12h2l1-2 1 3 1-1h1"/>
+              </svg>
+            </div>
+            <h3 class="card__titulo">Consultas Veterinárias</h3>
+            <p class="card__texto">Check-ups, vacinas e acompanhamento clínico com veterinários experientes.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 11l9-7 9 7"/>
+                <path d="M5 10v10h14V10"/>
+                <path d="M10 20v-6h4v6"/>
+              </svg>
+            </div>
+            <h3 class="card__titulo">Hotel para Pets</h3>
+            <p class="card__texto">Hospedagem segura e confortável para o seu pet quando você precisar viajar.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 8h16l-1.5 11.5a2 2 0 0 1-2 1.5H7.5a2 2 0 0 1-2-1.5L4 8Z"/>
+                <path d="M8 8V6a4 4 0 0 1 8 0v2"/>
+              </svg>
+            </div>
+            <h3 class="card__titulo">Loja &amp; Produtos</h3>
+            <p class="card__texto">Ração, brinquedos e acessórios selecionados para o bem-estar do seu pet.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SEÇÃO DE CONTATO ===================== -->
+    <section class="contato" id="contato">
+      <div class="container contato__container">
+
+        <div class="contato__info">
+          <span class="section__eyebrow section__eyebrow--claro">Fale conosco</span>
+          <h2 class="section__title section__title--claro">Vamos cuidar do seu pet</h2>
+          <p>Preencha o formulário ou fale com a gente pelos canais abaixo. Respondemos rapidinho!</p>
+
+          <ul class="contato__lista">
+            <li>📍 Av. Beira Mar, 1200 — Florianópolis, SC</li>
+            <li>📞 (48) 99999-0000</li>
+            <li>✉️ contato@floripapetshop.com.br</li>
+            <li>🕒 Seg. a Sáb. — 08h às 19h</li>
+          </ul>
+        </div>
+
+        <form class="form" id="contatoForm" novalidate>
+          <div class="form__grupo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+            <span class="form__erro" id="erroNome"></span>
+          </div>
+
+          <div class="form__grupo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+            <span class="form__erro" id="erroEmail"></span>
+          </div>
+
+          <div class="form__grupo">
+            <label for="pet">Nome do seu pet (opcional)</label>
+            <input type="text" id="pet" name="pet" placeholder="Ex: Toby">
+          </div>
+
+          <div class="form__grupo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte pra gente o que você precisa"></textarea>
+            <span class="form__erro" id="erroMensagem"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary form__botao">Enviar mensagem</button>
+
+          <p class="form__sucesso" id="formSucesso" role="status"></p>
+        </form>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <a href="#topo" class="logo logo--footer">
+        <img src="images/paw.svg" alt="" class="logo__icon">
+        <span>Floripa <strong>PetShop</strong></span>
+      </a>
+      <p>&copy; <span id="anoAtual"></span> Floripa PetShop. Todos os direitos reservados.</p>
+      <p class="footer__disclaimer">Projeto desenvolvido para fins educacionais — Desafio Extra SENAI/SC.</p>
+    </div>
+  </footer>
+
+  <button class="voltar-topo" id="voltarTopo" aria-label="Voltar ao topo">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

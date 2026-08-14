@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 380" fill="none">
+  <!-- sombra -->
+  <ellipse cx="210" cy="352" rx="150" ry="18" fill="#0F2B20" opacity="0.15"/>
+
+  <!-- cachorro (corpo) -->
+  <g>
+    <ellipse cx="170" cy="255" rx="105" ry="90" fill="#F5F8F6"/>
+    <!-- orelhas -->
+    <ellipse cx="90" cy="175" rx="26" ry="42" transform="rotate(-25 90 175)" fill="#2F6B4F"/>
+    <ellipse cx="250" cy="175" rx="26" ry="42" transform="rotate(25 250 175)" fill="#2F6B4F"/>
+    <!-- cabeça -->
+    <circle cx="170" cy="215" r="78" fill="#FFFFFF"/>
+    <!-- manchas -->
+    <ellipse cx="118" cy="235" rx="26" ry="32" fill="#2F6B4F" opacity="0.9"/>
+    <!-- focinho -->
+    <ellipse cx="170" cy="245" rx="34" ry="26" fill="#F5F8F6"/>
+    <circle cx="170" cy="238" r="9" fill="#1B1B1B"/>
+    <path d="M170 247 Q158 262 148 252" stroke="#1B1B1B" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M170 247 Q182 262 192 252" stroke="#1B1B1B" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- olhos -->
+    <circle cx="140" cy="200" r="7" fill="#1B1B1B"/>
+    <circle cx="200" cy="200" r="7" fill="#1B1B1B"/>
+    <circle cx="142" cy="197" r="2.2" fill="#FFFFFF"/>
+    <circle cx="202" cy="197" r="2.2" fill="#FFFFFF"/>
+  </g>
+
+  <!-- gato (corpo, sobreposto ao cachorro com position relativo no layout) -->
+  <g transform="translate(255 40)">
+    <ellipse cx="70" cy="220" rx="72" ry="62" fill="#A9D3B8"/>
+    <circle cx="70" cy="160" r="58" fill="#CFE8D9"/>
+    <!-- orelhas triangulares -->
+    <path d="M25 130 L15 80 L58 118 Z" fill="#CFE8D9"/>
+    <path d="M115 130 L125 80 L82 118 Z" fill="#CFE8D9"/>
+    <path d="M30 122 L24 92 L52 116 Z" fill="#2F6B4F"/>
+    <path d="M110 122 L116 92 L88 116 Z" fill="#2F6B4F"/>
+    <!-- olhos -->
+    <ellipse cx="50" cy="155" rx="6" ry="8" fill="#1B1B1B"/>
+    <ellipse cx="90" cy="155" rx="6" ry="8" fill="#1B1B1B"/>
+    <!-- focinho -->
+    <path d="M70 168 L64 176 L76 176 Z" fill="#1B1B1B"/>
+    <path d="M70 176 Q60 188 48 180" stroke="#1B1B1B" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M70 176 Q80 188 92 180" stroke="#1B1B1B" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- bigodes -->
+    <line x1="20" y1="168" x2="46" y2="172" stroke="#1B1B1B" stroke-width="2"/>
+    <line x1="20" y1="180" x2="46" y2="180" stroke="#1B1B1B" stroke-width="2"/>
+    <line x1="120" y1="168" x2="94" y2="172" stroke="#1B1B1B" stroke-width="2"/>
+    <line x1="120" y1="180" x2="94" y2="180" stroke="#1B1B1B" stroke-width="2"/>
+  </g>
+</svg>
